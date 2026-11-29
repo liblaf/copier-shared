@@ -68,6 +68,7 @@ jobs:
           commit-message: "chore(mega-linter): apply linters automatic fixes"
           branch: mega-linter/${{ github.head_ref || github.ref_name }}
           delete-branch: true
+          base: ${{ github.head_ref || github.ref_name }}
           sign-commits: true
           title: "chore(mega-linter): apply linters automatic fixes"
           body-path: ${{ runner.temp }}/megalinter-report.md
