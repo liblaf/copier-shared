@@ -7,6 +7,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.37](https://github.com/liblaf/copier-shared/releases/tag/v0.2.37) - 2026-12-02
+
+### ⚙️ Continuous Integrations
+
+- **(deps)** update jdx/mise-action digest to 7e2b3c3 (#278) - [59afd5a](https://github.com/liblaf/copier-shared/commit/59afd5aea181cdd73b93c909a3997ed23bfe52f2) by [@renovate[bot]](https://github.com/apps/renovate)
+
+### ❤️ Contributors
+
+- [@renovate[bot]](https://github.com/apps/renovate)
+- [@pre-commit-ci[bot]](https://github.com/apps/pre-commit-ci)
+
 ## [v0.2.36](https://github.com/liblaf/copier-shared/releases/tag/v0.2.36) - 2026-11-29
 
 ### ⚙️ Continuous Integrations
@@ -15,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please[bot]](https://github.com/apps/liblaf-release-please)
 - [@liblaf](https://github.com/liblaf)
 
 ## [v0.2.35](https://github.com/liblaf/copier-shared/releases/tag/v0.2.35) - 2026-11-29
