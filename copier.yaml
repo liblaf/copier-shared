@@ -1,52 +1,14 @@
 # ref: <https://copier.readthedocs.io/en/stable/configuring/>
-# ref: <https://gitlab.com/dreamer-labs/libraries/jinja2-ansible-filters/>
-# ref: <https://jinja.palletsprojects.com/en/stable/templates/>
 
 _answers_file: .config/copier/.copier-answers.shared.yaml
-
-_jinja_extensions:
-  - cookiecutter.extensions.SlugifyExtension
 
 _subdirectory: template
 
 _tasks:
-  - rm --force '.config/mise/conf.d/10-shared.toml'
-  - rm --force '.envrc'
+  - [
+      bash,
+      "{{ _copier_conf.src_path }}/tasks/cleanup.sh",
+      "{{ _copier_conf.answers_file }}"
+    ]
   - rm --force '.github/renovate.json'
-  - rm --force '.github/workflows/copier-update.yaml'
-  - rm --force '.github/workflows/mega-linter.yaml'
-  - rm --force '.github/workflows/shared-review.yaml'
-
-project_name:
-  type: str
-  help: The project name, for example "Grapes".
-
-project_name_slug:
-  type: str
-  help: A lowercase, URL-friendly project slug, for example "grapes".
-  default: "{{ project_name | slugify }}"
-
-author_name:
-  type: str
-  help: The author's name.
-  default: liblaf
-
-author_email:
-  type: str
-  help: The author's email address.
-  default: 30631553+liblaf@users.noreply.github.com
-
-license:
-  type: str
-  help: The project's license.
-  default: MIT
-
-github_user:
-  type: str
-  help: The GitHub username or organization name.
-  default: "{{ author_name }}"
-
-github_repo:
-  type: str
-  help: The GitHub repository name.
-  default: "{{ project_name_slug }}"
+  - gh actions-lock --accept-moved --no-narrow --relock
