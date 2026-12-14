@@ -9,6 +9,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.41](https://github.com/liblaf/copier-shared/releases/tag/v0.2.41) - 2026-12-14
+
+### ✨ Features
+
+- **(ci)** automate Copier updates with weekly pull requests - [93c4bb5](https://github.com/liblaf/copier-shared/commit/93c4bb5f524d778e2f3072d9ccd2547b76151852) by [@liblaf](https://github.com/liblaf)
+
+### 👷 Continuous Integrations
+
+- **(copier-update)** switch runner to ubuntu-latest - [df93064](https://github.com/liblaf/copier-shared/commit/df93064e850d0f105f3b9df87d2a3fee668dcb4d) by [@liblaf](https://github.com/liblaf)
+
+### ❤️ Contributors
+
+- [@liblaf](https://github.com/liblaf)
+
 ## [v0.2.40](https://github.com/liblaf/copier-shared/releases/tag/v0.2.40) - 2026-12-14
 
 ### 🐛 Bug Fixes
@@ -17,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-ci\[bot\]](https://github.com/apps/liblaf-ci)
 - [@liblaf](https://github.com/liblaf)
 
 ## [v0.2.39](https://github.com/liblaf/copier-shared/releases/tag/v0.2.39) - 2026-12-14
