@@ -4,9 +4,9 @@
 
 [tasks.copier-update]
 description = "Reapply all Copier templates using their saved answers"
-file = "https://cdn.jsdelivr.net/gh/liblaf/copier-shared@0f2d9ff4d7ff73fc57025b5fb2daf902793935c6/mise-tasks/copier-update.sh"
+file = "https://cdn.jsdelivr.net/gh/liblaf/copier-shared@818ca3836b9c2fd722a13d6a87a31fd37729a6f6/mise-tasks/copier-update.sh"
 interactive = true
 
 [tasks.cspell-init]
 description = "Regenerate the CSpell config from unrecognized words in the project"
-file = "https://cdn.jsdelivr.net/gh/liblaf/copier-shared@0f2d9ff4d7ff73fc57025b5fb2daf902793935c6/mise-tasks/cspell-init.sh"
+file = "https://cdn.jsdelivr.net/gh/liblaf/copier-shared@818ca3836b9c2fd722a13d6a87a31fd37729a6f6/mise-tasks/cspell-init.sh"

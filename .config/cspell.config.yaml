@@ -14,6 +14,7 @@ words:
   - inplace
   - liblaf
   - orhun
+  - pipx
   - pytest
   - relock
   - rumdl
