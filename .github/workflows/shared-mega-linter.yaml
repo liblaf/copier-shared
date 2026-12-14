@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 env:
   # ref: <https://force-color.org/>
@@ -35,9 +36,11 @@ jobs:
         name: MegaLinter
         uses: liblaf/megalinter-custom-flavor-all@main
         env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MARKDOWN_SUMMARY_REPORTER: true
           MEGALINTER_CONFIG: https://raw.githubusercontent.com/liblaf/megalinter-custom-flavor-all/refs/heads/main/.config/mega-linter.yaml
       - if: success() || failure()
-        name: Upload reports
+        name: Upload Reports
         uses: actions/upload-artifact@v7
         with:
           name: mega-linter-reports
@@ -46,7 +49,10 @@ jobs:
             megalinter-reports
           include-hidden-files: true
       - if: success() || failure()
-        name: Remove MegaLinter reports
+        name: Add Summary
+        run: cat 'megalinter-reports/megalinter-report.md' > "$GITHUB_STEP_SUMMARY"
+      - if: success() || failure()
+        name: Remove MegaLinter Reports
         run: sudo rm --force --recursive 'mega-linter.log' 'megalinter-reports'
       - if: success() || failure()
         name: autofix.ci

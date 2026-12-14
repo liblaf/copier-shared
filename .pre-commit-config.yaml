@@ -17,7 +17,7 @@ ci:
 
 repos:
   - repo: https://github.com/JohnnyMorganz/StyLua
-    rev: v2.6.0
+    rev: v2.7.0
     hooks:
       - id: stylua-github
   - repo: https://github.com/astral-sh/ruff-pre-commit
@@ -27,6 +27,10 @@ repos:
         args:
           - --fix
       - id: ruff-format
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: v1.4.0
+    hooks:
+      - id: ty
   - repo: https://github.com/biomejs/pre-commit
     rev: v2.6.11
     hooks:
