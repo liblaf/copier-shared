@@ -18,7 +18,7 @@ env:
 jobs:
   copier-update:
     name: Copier Update
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     environment:
       name: bot
       deployment: false
