@@ -71,11 +71,15 @@ repos:
       - id: check-illegal-windows-names
       - id: check-merge-conflict
       - id: check-symlinks
+      - id: debug-statements
       - id: destroyed-symlinks
       - id: detect-private-key
       - id: end-of-file-fixer
       - id: fix-byte-order-marker
       - id: mixed-line-ending
+      - id: name-tests-test
+        args:
+          - --pytest-test-first
       - id: trailing-whitespace
   - repo: https://github.com/rhysd/actionlint
     rev: v1.7.12
