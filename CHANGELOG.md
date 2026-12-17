@@ -9,6 +9,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.42](https://github.com/liblaf/copier-shared/releases/tag/v0.2.42) - 2026-12-17
+
+### 📝 Documentation
+
+- **(mise)** describe the actions-lock task - [0cc4007](https://github.com/liblaf/copier-shared/commit/0cc400716c8a8ef3493cd0cd9337e4c5deca2330) by [@liblaf](https://github.com/liblaf)
+
+### ❤️ Contributors
+
+- [@liblaf](https://github.com/liblaf)
+
 ## [v0.2.41](https://github.com/liblaf/copier-shared/releases/tag/v0.2.41) - 2026-12-14
 
 ### ✨ Features
@@ -21,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-ci\[bot\]](https://github.com/apps/liblaf-ci)
 - [@liblaf](https://github.com/liblaf)
 
 ## [v0.2.40](https://github.com/liblaf/copier-shared/releases/tag/v0.2.40) - 2026-12-14
