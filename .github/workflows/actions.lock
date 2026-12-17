@@ -39,7 +39,7 @@ dependencies:
         repo_id: 192625955
     'liblaf/megalinter-custom-flavor-all@main':
         ref: 'main'
-        commit: 'sha1-b61f1b755c6daa7b1daa1af29c2d9d7f5162db0b'
+        commit: 'sha1-6ae580b1276df1bc303a69e7bbf5e20f0c81c425'
         owner_id: 30631553
         repo_id: 1195920831
     'orhun/git-cliff-action@v4':
