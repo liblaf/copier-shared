@@ -8,9 +8,7 @@ enableGlobDot: true
 maxFileSize: 500KB
 useGitignore: true
 words:
-  - direnv
   - envrc
-  - golangci
   - inplace
   - liblaf
   - orhun
@@ -19,7 +17,6 @@ words:
   - relock
   - rumdl
   - rvben
-  - shfmt
   - strenv
   - stylua
   - zizmor
