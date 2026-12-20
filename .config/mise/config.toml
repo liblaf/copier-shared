@@ -1,0 +1,5 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
+[tasks.actions-lock]
+description = "Refresh GitHub Actions dependency pins in actions.lock"
+run = "gh actions-lock --accept-moved --no-narrow --relock"
