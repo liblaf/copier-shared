@@ -104,3 +104,4 @@ repos:
         args:
           - --fix
           - --no-progress
+          - --offline
