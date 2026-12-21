@@ -9,7 +9,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v0.2.42](https://github.com/liblaf/copier-shared/releases/tag/v0.2.42) - 2026-12-20
+## [v0.2.43](https://github.com/liblaf/copier-shared/releases/tag/v0.2.43) - 2026-12-21
+
+### 🐛 Bug Fixes
+
+- prevent Prettier from reformatting generated Copier answers - [7562e63](https://github.com/liblaf/copier-shared/commit/7562e63074e511d35a96e961d99b2f6372a6428d) by [@liblaf](https://github.com/liblaf)
+
+### 👷 Continuous Integrations
+
+- **(mega-linter)** allow autofixes for Dependabot - [ed36496](https://github.com/liblaf/copier-shared/commit/ed364963612362fb84571ef27452fc053089f265) by [@liblaf](https://github.com/liblaf)
+- **(megalinter)** disable auto-fixes for Dependabot and fork PRs - [0447c77](https://github.com/liblaf/copier-shared/commit/0447c77378bae8afd10f6755f20a0d061faea844) by [@liblaf](https://github.com/liblaf)
+
+### ❤️ Contributors
+
+- [@liblaf](https://github.com/liblaf)
+
+## [v0.2.42](https://github.com/liblaf/copier-shared/releases/tag/v0.2.42) - 2026-12-21
 
 ### 🐛 Bug Fixes
 
@@ -21,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-ci\[bot\]](https://github.com/apps/liblaf-ci)
 - [@liblaf](https://github.com/liblaf)
 - [@liblaf-copier\[bot\]](https://github.com/apps/liblaf-copier)
 
