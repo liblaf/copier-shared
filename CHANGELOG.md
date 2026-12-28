@@ -9,6 +9,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.44](https://github.com/liblaf/copier-shared/releases/tag/v0.2.44) - 2026-12-28
+
+### 👷 Continuous Integrations
+
+- **(pre-commit)** skip golangci-lint - [0253f3d](https://github.com/liblaf/copier-shared/commit/0253f3ddcb439965104f5a1b55e5efef309ec5dc) by [@liblaf](https://github.com/liblaf)
+
+### ❤️ Contributors
+
+- [@liblaf](https://github.com/liblaf)
+- [@liblaf-ci\[bot\]](https://github.com/apps/liblaf-ci)
+- [@pre-commit-ci\[bot\]](https://github.com/apps/pre-commit-ci)
+
 ## [v0.2.43](https://github.com/liblaf/copier-shared/releases/tag/v0.2.43) - 2026-12-21
 
 ### 🐛 Bug Fixes
@@ -22,6 +34,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-ci\[bot\]](https://github.com/apps/liblaf-ci)
 - [@liblaf](https://github.com/liblaf)
 
 ## [v0.2.42](https://github.com/liblaf/copier-shared/releases/tag/v0.2.42) - 2026-12-21
