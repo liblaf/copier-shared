@@ -13,6 +13,7 @@ ci:
   autoupdate_commit_msg: |-
     chore(pre-commit): pre-commit autoupdate
   skip:
+    - golangci-lint
     - shellcheck
     - ty
 
